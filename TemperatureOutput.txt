@@ -1,0 +1,10 @@
+Enter a number and unit (C or F): 100 V
+Invalid unit. Enter C or F: F
+37.8 C
+Do you want to compute another temperature? (yes/no): yes
+Enter a number and unit (C or F): 212 F
+100.0 C
+Do you want to compute another temperature? (yes/no): yes
+Enter a number and unit (C or F): 0 C
+32.0 F
+Do you want to compute another temperature? (yes/no): no
